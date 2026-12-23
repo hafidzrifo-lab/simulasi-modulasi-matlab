@@ -1,0 +1,24 @@
+Eb/N0 yang dibutuhkan (dB): BER 1e-3 | 1e-5
+  BPSK/QPSK            6.79 |   9.59
+  OOK/BFSK koheren     9.80 |  12.60
+  16-QAM              10.52 |  13.43
+  DBPSK                7.93 |  10.34
+  BFSK non-koheren    10.94 |  13.35
+  8-PSK               10.01 |  12.97
+  Rayleigh BPSK 1e-3: 23.97 dB
+
+Validasi pada Eb/N0 = 8 dB (teori | simulasi | galat)
+  BPSK               1.909e-04 | 1.890e-04 | 378
+  QPSK               1.909e-04 | 1.715e-04 | 343
+  OOK                6.004e-03 | 6.042e-03 | 12084
+  BFSK koheren       6.004e-03 | 6.019e-03 | 12037
+  DBPSK              9.094e-04 | 8.845e-04 | 1769
+  BFSK non-koheren   2.132e-02 | 2.133e-02 | 42654
+  8-PSK              6.181e-03 | 6.142e-03 | 12283
+  16-QAM             9.247e-03 | 9.269e-03 | 18537
+
+Rayleigh 24 dB: BPSK sim 9.890e-04 teori 9.923e-04 | BFSK sim 1.950e-03 teori 1.979e-03
+
+Hamming: titik potong teori 5.85 dB; keuntungan 0.31 dB (1e-4), 0.41 dB (1e-5)
+
+Ambang FM (kisi 2.5 dB): beta=1: 15.0, beta=2: 17.5, beta=5: 22.5 dB
